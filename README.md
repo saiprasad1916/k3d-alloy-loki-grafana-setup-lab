@@ -415,12 +415,15 @@ curl -G -s "http://localhost:3100/loki/api/v1/query_range" \
   --data-urlencode "end=$(date -u +%s%N)" \
   --data-urlencode 'limit=20'
 ```
+<img width="1917" height="1078" alt="Screenshot 2026-12-04 102347" src="https://github.com/user-attachments/assets/1290cec2-9158-4a10-ac23-8f36c4822b8b" />
+
 
 Expected test log message:
 
 ```
 K3D ALLOY LOKI TEST LOG
 ```
+<img width="1917" height="1078" alt="Screenshot 2026-12-04 102347" src="https://github.com/user-attachments/assets/4c1e9efa-dbab-4960-ba7d-d7a92886f96c" />
 
 ### **Log Ingestion Verification**
 
