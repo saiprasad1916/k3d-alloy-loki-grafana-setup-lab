@@ -1,5 +1,3 @@
-Below is the **complete, copy-paste-ready&#x20;**`README.md` for your K3d + Grafana Alloy + Loki + Grafana project.
-
 It includes the project overview, architecture, prerequisites, installation commands, configuration, verification, troubleshooting, screenshots and learning outcomes.
 
 In your Codespace terminal, run:
